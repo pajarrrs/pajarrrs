@@ -1,6 +1,6 @@
 <a href="https://github.com/pajarrrs/pajarrrs">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=2">
-    <img alt="Pajar's GitHub Profile README" src="./light_mode.svg?v=2">
+    <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg?v=20261216">
+    <img alt="Pajar's GitHub Profile README" src="./light_mode.svg?v=20261216">
   </picture>
 </a>
