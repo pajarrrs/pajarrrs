@@ -112,8 +112,12 @@ def fetch_github_stats():
     }
 
 
-def make_dots(total_len: int, text: str) -> str:
-    n = max(1, total_len - len(text))
+LINE_WIDTH = 60
+PIPE_COL = 38
+
+
+def dots_for(total_width: int, used_chars: int) -> str:
+    n = max(1, total_width - used_chars - 2)
     return " " + ("." * n) + " "
 
 
@@ -126,8 +130,9 @@ def update_svg(filename: str, uptime_str: str, stats):
     with open(filename, "r", encoding="utf-8") as f:
         svg = f.read()
 
+    uptime_visual_len = len(uptime_str) + (1 if "🎂" in uptime_str else 0)
     svg = replace_by_id(svg, "age_data", uptime_str)
-    svg = replace_by_id(svg, "age_data_dots", make_dots(51, uptime_str))
+    svg = replace_by_id(svg, "age_data_dots", dots_for(LINE_WIDTH, len(". Uptime:") + uptime_visual_len))
 
     if stats:
         repo_s = f"{stats['repos']:,}"
@@ -139,17 +144,30 @@ def update_svg(filename: str, uptime_str: str, stats):
         loc_add_s = f"{stats['loc_add']:,}"
         loc_del_s = f"{stats['loc_del']:,}"
 
+        repo_fixed = len(". Repos:") + len(" {Contributed: ") + len("} ") + len(repo_s) + len(contrib_s)
+        repo_dots = dots_for(PIPE_COL, repo_fixed)
+        repo_left_len = repo_fixed + len(repo_dots)
+        star_dots = dots_for(LINE_WIDTH, repo_left_len + len("| Stars:") + len(star_s))
+
+        commit_fixed = len(". Commits:") + len(" ") + len(commit_s)
+        commit_dots = dots_for(PIPE_COL, commit_fixed)
+        commit_left_len = commit_fixed + len(commit_dots)
+        follower_dots = dots_for(LINE_WIDTH, commit_left_len + len("| Followers:") + len(follower_s))
+
+        loc_fixed = len(". Lines of Code:") + len(f"{loc_net_s} ( {loc_add_s}++, {loc_del_s}-- )")
+        loc_dots = dots_for(LINE_WIDTH, loc_fixed)
+
         svg = replace_by_id(svg, "repo_data", repo_s)
-        svg = replace_by_id(svg, "repo_data_dots", make_dots(7, repo_s))
+        svg = replace_by_id(svg, "repo_data_dots", repo_dots)
         svg = replace_by_id(svg, "contrib_data", contrib_s)
         svg = replace_by_id(svg, "star_data", star_s)
-        svg = replace_by_id(svg, "star_data_dots", make_dots(12, star_s))
+        svg = replace_by_id(svg, "star_data_dots", star_dots)
         svg = replace_by_id(svg, "commit_data", commit_s)
-        svg = replace_by_id(svg, "commit_data_dots", make_dots(21, commit_s))
+        svg = replace_by_id(svg, "commit_data_dots", commit_dots)
         svg = replace_by_id(svg, "follower_data", follower_s)
-        svg = replace_by_id(svg, "follower_data_dots", make_dots(9, follower_s))
+        svg = replace_by_id(svg, "follower_data_dots", follower_dots)
         svg = replace_by_id(svg, "loc_data", loc_net_s)
-        svg = replace_by_id(svg, "loc_data_dots", make_dots(11, loc_net_s))
+        svg = replace_by_id(svg, "loc_data_dots", loc_dots)
         svg = replace_by_id(svg, "loc_add", loc_add_s)
         svg = replace_by_id(svg, "loc_del", loc_del_s)
 
