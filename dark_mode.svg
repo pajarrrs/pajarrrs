@@ -138,7 +138,7 @@ text, tspan {white-space: pre;}
 <tspan x="574" y="60">github@pajarrrs</tspan><tspan class="cc"> ————————————————————————————————————————————</tspan>
 <tspan x="574" y="90" class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ............................... </tspan><tspan fill="#22c55e">●<animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite"/></tspan> <tspan class="value">Running (stable)</tspan>
 <tspan x="574" y="120" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................................................ </tspan><tspan class="value">Pajar</tspan>
-<tspan x="574" y="150" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ....................... </tspan><tspan class="value" id="age_data">21 years, 10 months, 1 day</tspan>
+<tspan x="574" y="150" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ...................... </tspan><tspan class="value" id="age_data">21 years, 10 months, 2 days</tspan>
 <tspan x="574" y="180" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">Bogor, ID (UTC+7)</tspan>
 <tspan x="574" y="210" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Software Engineer Specialist</tspan>
 <tspan x="574" y="240" class="cc">. </tspan><tspan class="key">Environment</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Laravel, Node.js, React, Vue</tspan>
