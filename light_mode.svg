@@ -12,157 +12,152 @@ text, tspan {white-space: pre;}
 
 <g id="portrait-open" font-size="12.4px">
   <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.94;0.955;0.97;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
-  <text x="20" y="52" fill="#24292f">
-<tspan x="20" y="52.00" textLength="506" lengthAdjust="spacingAndGlyphs">                                                                    </tspan>
-<tspan x="20" y="65.25" textLength="506" lengthAdjust="spacingAndGlyphs">                          ▒▓▓▓▓██▓▓▓▓▓▓▒▒                           </tspan>
-<tspan x="20" y="78.50" textLength="506" lengthAdjust="spacingAndGlyphs">                      ▓▓▓███████████▓█▓▓▓▓▓▓                        </tspan>
-<tspan x="20" y="91.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▓▓█████████████▓▓▓██▓▓▓▓▓▓▓▒                     </tspan>
-<tspan x="20" y="105.00" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▓████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒                   </tspan>
-<tspan x="20" y="118.25" textLength="506" lengthAdjust="spacingAndGlyphs">                ▓████▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▒                  </tspan>
-<tspan x="20" y="131.50" textLength="506" lengthAdjust="spacingAndGlyphs">               ▓███▓▒▒▒▒▒▓▓▓▓▓▓▒▒░░░▒░░░░░░░▓▒▓▓▓▓▓                 </tspan>
-<tspan x="20" y="144.75" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓██▓▓▒▒▒▒░░░░░░░░░░░░░░░░░░░░ ░▓████▒                </tspan>
-<tspan x="20" y="158.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▓▓▓▓▓▒▒▒▒░░░░░░░░░░       ░░   ▒▓██▒                </tspan>
-<tspan x="20" y="171.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▓▓▓▓▒▒▒▒░░░░░░░░░         ░░░   ▒▓█▒                </tspan>
-<tspan x="20" y="184.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▒▓▒▒▒▒▒░░░░░░░░      ░░░░░░░░ ░▓▓█▒               </tspan>
-<tspan x="20" y="197.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▓▓▒▒▒▒░░░░░ ░░  ░░░░░░░ ░░░░░░ ░▓▓▒               </tspan>
-<tspan x="20" y="211.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▓▓▒▒▒▒░░░░░       ░░       ░░  ░  ▓▓▒               </tspan>
-<tspan x="20" y="224.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▒▓▓▓▓▓▓▓▒▒▒░░░░ ░░░░░░░▒▒▓▒▒░▒░    ▒▓▒               </tspan>
-<tspan x="20" y="237.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▒▒▓▓▓▓▓▓▓▓▓▓▒▒░░░░░▒▒▒▒▒░░   ░░   ░▓▒               </tspan>
-<tspan x="20" y="250.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▒▒▓▒▒▓▒░ ░▒▓▓▓▓▓▒░▒▓▓▒▓▒▓▒▒░░░░   ░▒                </tspan>
-<tspan x="20" y="264.00" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓▒▓▓▓█████░▓▓▓▓▓▓░  ░▓▓▓▓██▓▓▓▓▒░  ░▓▒▒▒             </tspan>
-<tspan x="20" y="277.25" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▒█▓▒▒▓▓▓▓▓▓▓▓ ▒▒░▓▒     ▒▓▓▓▓▒░░     ░▓░░▓▒            </tspan>
-<tspan x="20" y="290.50" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒░░▒▒▒▒▒░░░  ▒▓░       ░░░░    ░  ░░░ ░▒▒           </tspan>
-<tspan x="20" y="303.75" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒░░░░░     ▒▓▒░      ░        ░  ░░▓▒░░▒           </tspan>
-<tspan x="20" y="317.00" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒▒░░░░    ░░ ░░      ░▒░      ░░░░ ░▒░▒            </tspan>
-<tspan x="20" y="330.25" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓██▓▓▓▒░░░░    ▓▓▓█▓▓▓▓▓▓▓ ░▒░░░░ ░░░░░░░░░▒            </tspan>
-<tspan x="20" y="343.50" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▓█▓▓▒▓▒▒░░░░░▒▓▓▓▓▓▓▒▒▒▒   ░░░░░░░░░░░░ ▒▒             </tspan>
-<tspan x="20" y="356.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▒▓▓▓▓▓▒▒▒░░▓▓▓▒▒░░ ░░   ░░▒▒ ░░░░░░░░░▒               </tspan>
-<tspan x="20" y="370.00" textLength="506" lengthAdjust="spacingAndGlyphs">               ▒▒▓▓▓▒▒▒░ ▓██▓▓▓▓▓▒░░▓▓▓▓▓▓░░░░░░░░ ▒                </tspan>
-<tspan x="20" y="383.25" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▒▓▓▓▓▒░  ░▒▒▒▒░░░░ ░░   ░░░░░░░░░▒                 </tspan>
-<tspan x="20" y="396.50" textLength="506" lengthAdjust="spacingAndGlyphs">                  ▒▓▓▓▓▒░░░░▒▒▒▒░░░░░    ░░░░░░░▒▒                  </tspan>
-<tspan x="20" y="409.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▒▓▓▓▓▒▒▒░░░░░░░░░░   ░░░░░░▒▒▒                   </tspan>
-<tspan x="20" y="423.00" textLength="506" lengthAdjust="spacingAndGlyphs">                    ▒▓▓▓▒▒▒░░             ░░░▒▒▒▒                   </tspan>
-<tspan x="20" y="436.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▒▓▒░░░        ░░░▒▒▓▒░▒                   </tspan>
-<tspan x="20" y="449.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒███▓▓▓▓▓▓░░░░░░░░▒▒▓▓▓▓▒░▒                    </tspan>
-<tspan x="20" y="462.75" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓████████▓▓▓▓▓▓▓▓▓▓▓▓▓░░░▒                    </tspan>
-<tspan x="20" y="476.00" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓██████████████▓▓▓▓░░░░░▒                    </tspan>
-<tspan x="20" y="489.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓█████████▓▓▓░░░░░░░░▒                    </tspan>
-<tspan x="20" y="502.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓▓████▓▓▓▓▒░░░░░░░░░ ▒                    </tspan>
-<tspan x="20" y="515.75" textLength="506" lengthAdjust="spacingAndGlyphs">                    █▓▓▓▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░░ ▒                     </tspan>
-<tspan x="20" y="529.00" textLength="506" lengthAdjust="spacingAndGlyphs">                  ███▒▓▓▓▓▓▓▓▓▓▓▒░░░░░░░░░░░ ▒▒▓▒▒▓                 </tspan>
-<tspan x="20" y="542.25" textLength="506" lengthAdjust="spacingAndGlyphs">                  ████▒█▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░▒▓▓▒▒▒▒                 </tspan>
-<tspan x="20" y="555.50" textLength="506" lengthAdjust="spacingAndGlyphs">              █████▓▓██▒▒▓▓▓▓▓▓▓▒▒▒░░░░░░ ░▓▓▓▒▒▒▒▒▒▒▓▒             </tspan>
-<tspan x="20" y="568.75" textLength="506" lengthAdjust="spacingAndGlyphs">         ▓███▓▓▓▓██▓▒▓█▓▓▒▓▓▒▓▓▓▓▒▒▒▒░▓░░░▓█▓▒▒▒▒▒▒▒▒█▒▒▒▒▒▒        </tspan>
-<tspan x="20" y="582.00" textLength="506" lengthAdjust="spacingAndGlyphs">     ▓███▓▓▓▓▓▓▓▓▓▓█▓▒▓▓▓▒▓▓▓▒▓▓▓▓▒▒▒▒░░▒▓█▒▒▒▒▒▒▒▒▒▒█▒▒▒▒▒▒▒▓▒▒▓   </tspan>
-<tspan x="20" y="595.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓░░▒▓▒▓▒▒░▒▓▓▓▒▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▒▒▓▒▒▓█▓</tspan>
-<tspan x="20" y="608.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓███▓▒▓▒  ░░░▓▒█████▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▓▓▒▒▒▒▓█</tspan>
-<tspan x="20" y="621.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██████████▒ ▒██████████▒▒▒▒▒▒▒▒▒▓▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
-<tspan x="20" y="635.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓▓▓█████████████▒██▓██████████▓▒▒▒▒▒▓▒▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
-<tspan x="20" y="648.25" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓████████████████▓▓▓▓▓███████████▓▒▒▓▒▒▒▒▒▒▒█▓▒▓▒▒▓</tspan>
-<tspan x="20" y="661.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓████▓▓▓▓██▓▓▓████▓▓▓▓▓▓▓▓████████▓▓▓▓▓▒▒▒▒▒▒▓█▒▒▓▓▒▓</tspan>
-<tspan x="20" y="674.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓█▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓███▓█▓▓▓▓▒▒▒▒▒▒▓█▒▒▓█▒▒</tspan>
-<tspan x="20" y="688.00" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓█▒▒▒█▓▒</tspan>
-<tspan x="20" y="701.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓▓▒▒▒▓█▓</tspan>
-<tspan x="20" y="714.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▒▒▒▒▓▓▒▒▒▒██</tspan>
-<tspan x="20" y="727.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▓▒▒▒▓▓▒▒▒▒▓█</tspan>
-<tspan x="20" y="741.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▓▒▒▓▒▒▓▓▓▒▒▒▒▒▓</tspan>
-<tspan x="20" y="754.25" textLength="506" lengthAdjust="spacingAndGlyphs">█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▒▓▓▓▓▒▒▒▓▓▒▒▓▒▒▓</tspan>
-<tspan x="20" y="767.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▒▒▒▓▓▒▒▓▒▒▒</tspan>
-<tspan x="20" y="780.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▓▓▒▒▓▓▒▓▓▒▒▒</tspan>
+  <text x="30" y="52" fill="#24292f">
+<tspan x="30" y="52.00" textLength="506" lengthAdjust="spacingAndGlyphs">                                                                    </tspan>
+<tspan x="30" y="65.25" textLength="506" lengthAdjust="spacingAndGlyphs">                          ▒▓▓▓▓██▓▓▓▓▓▓▒▒                           </tspan>
+<tspan x="30" y="78.50" textLength="506" lengthAdjust="spacingAndGlyphs">                      ▓▓▓███████████▓█▓▓▓▓▓▓                        </tspan>
+<tspan x="30" y="91.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▓▓█████████████▓▓▓██▓▓▓▓▓▓▓▒                     </tspan>
+<tspan x="30" y="105.00" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▓████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒                   </tspan>
+<tspan x="30" y="118.25" textLength="506" lengthAdjust="spacingAndGlyphs">                ▓████▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▒                  </tspan>
+<tspan x="30" y="131.50" textLength="506" lengthAdjust="spacingAndGlyphs">               ▓███▓▒▒▒▒▒▓▓▓▓▓▓▒▒░░░▒░░░░░░░▓▒▓▓▓▓▓                 </tspan>
+<tspan x="30" y="144.75" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓██▓▓▒▒▒▒░░░░░░░░░░░░░░░░░░░░ ░▓████▒                </tspan>
+<tspan x="30" y="158.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▓▓▓▓▓▒▒▒▒░░░░░░░░░░       ░░   ▒▓██▒                </tspan>
+<tspan x="30" y="171.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▓▓▓▓▒▒▒▒░░░░░░░░░         ░░░   ▒▓█▒                </tspan>
+<tspan x="30" y="184.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▒▓▒▒▒▒▒░░░░░░░░      ░░░░░░░░ ░▓▓█▒               </tspan>
+<tspan x="30" y="197.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▓▓▒▒▒▒░░░░░ ░░  ░░░░░░░ ░░░░░░ ░▓▓▒               </tspan>
+<tspan x="30" y="211.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▓▓▒▒▒▒░░░░░       ░░       ░░  ░  ▓▓▒               </tspan>
+<tspan x="30" y="224.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▒▓▓▓▓▓▓▓▒▒▒░░░░ ░░░░░░░▒▒▓▒▒░▒░    ▒▓▒               </tspan>
+<tspan x="30" y="237.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▒▒▓▓▓▓▓▓▓▓▓▓▒▒░░░░░▒▒▒▒▒░░   ░░   ░▓▒               </tspan>
+<tspan x="30" y="250.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▒▒▓▒▒▓▒░ ░▒▓▓▓▓▓▒░▒▓▓▒▓▒▓▒▒░░░░   ░▒                </tspan>
+<tspan x="30" y="264.00" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓▒▓▓▓█████░▓▓▓▓▓▓░  ░▓▓▓▓██▓▓▓▓▒░  ░▓▒▒▒             </tspan>
+<tspan x="30" y="277.25" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▒█▓▒▒▓▓▓▓▓▓▓▓ ▒▒░▓▒     ▒▓▓▓▓▒░░     ░▓░░▓▒            </tspan>
+<tspan x="30" y="290.50" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒░░▒▒▒▒▒░░░  ▒▓░       ░░░░    ░  ░░░ ░▒▒           </tspan>
+<tspan x="30" y="303.75" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒░░░░░     ▒▓▒░      ░        ░  ░░▓▒░░▒           </tspan>
+<tspan x="30" y="317.00" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒▒░░░░    ░░ ░░      ░▒░      ░░░░ ░▒░▒            </tspan>
+<tspan x="30" y="330.25" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓██▓▓▓▒░░░░    ▓▓▓█▓▓▓▓▓▓▓ ░▒░░░░ ░░░░░░░░░▒            </tspan>
+<tspan x="30" y="343.50" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▓█▓▓▒▓▒▒░░░░░▒▓▓▓▓▓▓▒▒▒▒   ░░░░░░░░░░░░ ▒▒             </tspan>
+<tspan x="30" y="356.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▒▓▓▓▓▓▒▒▒░░▓▓▓▒▒░░ ░░   ░░▒▒ ░░░░░░░░░▒               </tspan>
+<tspan x="30" y="370.00" textLength="506" lengthAdjust="spacingAndGlyphs">               ▒▒▓▓▓▒▒▒░ ▓██▓▓▓▓▓▒░░▓▓▓▓▓▓░░░░░░░░ ▒                </tspan>
+<tspan x="30" y="383.25" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▒▓▓▓▓▒░  ░▒▒▒▒░░░░ ░░   ░░░░░░░░░▒                 </tspan>
+<tspan x="30" y="396.50" textLength="506" lengthAdjust="spacingAndGlyphs">                  ▒▓▓▓▓▒░░░░▒▒▒▒░░░░░    ░░░░░░░▒▒                  </tspan>
+<tspan x="30" y="409.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▒▓▓▓▓▒▒▒░░░░░░░░░░   ░░░░░░▒▒▒                   </tspan>
+<tspan x="30" y="423.00" textLength="506" lengthAdjust="spacingAndGlyphs">                    ▒▓▓▓▒▒▒░░             ░░░▒▒▒▒                   </tspan>
+<tspan x="30" y="436.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▒▓▒░░░        ░░░▒▒▓▒░▒                   </tspan>
+<tspan x="30" y="449.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒███▓▓▓▓▓▓░░░░░░░░▒▒▓▓▓▓▒░▒                    </tspan>
+<tspan x="30" y="462.75" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓████████▓▓▓▓▓▓▓▓▓▓▓▓▓░░░▒                    </tspan>
+<tspan x="30" y="476.00" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓██████████████▓▓▓▓░░░░░▒                    </tspan>
+<tspan x="30" y="489.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓█████████▓▓▓░░░░░░░░▒                    </tspan>
+<tspan x="30" y="502.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓▓████▓▓▓▓▒░░░░░░░░░ ▒                    </tspan>
+<tspan x="30" y="515.75" textLength="506" lengthAdjust="spacingAndGlyphs">                    █▓▓▓▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░░ ▒                     </tspan>
+<tspan x="30" y="529.00" textLength="506" lengthAdjust="spacingAndGlyphs">                  ███▒▓▓▓▓▓▓▓▓▓▓▒░░░░░░░░░░░ ▒▒▓▒▒▓                 </tspan>
+<tspan x="30" y="542.25" textLength="506" lengthAdjust="spacingAndGlyphs">                  ████▒█▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░▒▓▓▒▒▒▒                 </tspan>
+<tspan x="30" y="555.50" textLength="506" lengthAdjust="spacingAndGlyphs">              █████▓▓██▒▒▓▓▓▓▓▓▓▒▒▒░░░░░░ ░▓▓▓▒▒▒▒▒▒▒▓▒             </tspan>
+<tspan x="30" y="568.75" textLength="506" lengthAdjust="spacingAndGlyphs">         ▓███▓▓▓▓██▓▒▓█▓▓▒▓▓▒▓▓▓▓▒▒▒▒░▓░░░▓█▓▒▒▒▒▒▒▒▒█▒▒▒▒▒▒        </tspan>
+<tspan x="30" y="582.00" textLength="506" lengthAdjust="spacingAndGlyphs">     ▓███▓▓▓▓▓▓▓▓▓▓█▓▒▓▓▓▒▓▓▓▒▓▓▓▓▒▒▒▒░░▒▓█▒▒▒▒▒▒▒▒▒▒█▒▒▒▒▒▒▒▓▒▒▓   </tspan>
+<tspan x="30" y="595.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓░░▒▓▒▓▒▒░▒▓▓▓▒▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▒▒▓▒▒▓█▓</tspan>
+<tspan x="30" y="608.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓███▓▒▓▒  ░░░▓▒█████▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▓▓▒▒▒▒▓█</tspan>
+<tspan x="30" y="621.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██████████▒ ▒██████████▒▒▒▒▒▒▒▒▒▓▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
+<tspan x="30" y="635.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓▓▓█████████████▒██▓██████████▓▒▒▒▒▒▓▒▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
+<tspan x="30" y="648.25" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓████████████████▓▓▓▓▓███████████▓▒▒▓▒▒▒▒▒▒▒█▓▒▓▒▒▓</tspan>
+<tspan x="30" y="661.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓████▓▓▓▓██▓▓▓████▓▓▓▓▓▓▓▓████████▓▓▓▓▓▒▒▒▒▒▒▓█▒▒▓▓▒▓</tspan>
+<tspan x="30" y="674.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓█▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓███▓█▓▓▓▓▒▒▒▒▒▒▓█▒▒▓█▒▒</tspan>
+<tspan x="30" y="688.00" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓█▒▒▒█▓▒</tspan>
+<tspan x="30" y="701.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓▓▒▒▒▓█▓</tspan>
+<tspan x="30" y="714.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▒▒▒▒▓▓▒▒▒▒██</tspan>
+<tspan x="30" y="727.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▓▒▒▒▓▓▒▒▒▒▓█</tspan>
+<tspan x="30" y="741.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▓▒▒▓▒▒▓▓▓▒▒▒▒▒▓</tspan>
+<tspan x="30" y="754.25" textLength="506" lengthAdjust="spacingAndGlyphs">█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▒▓▓▓▓▒▒▒▓▓▒▒▓▒▒▓</tspan>
+<tspan x="30" y="767.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▒▒▒▓▓▒▒▓▒▒▒</tspan>
+<tspan x="30" y="780.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▓▓▒▒▓▓▒▓▓▒▒▒</tspan>
   </text>
 </g>
 
 <g id="portrait-closed" opacity="0" font-size="12.4px">
   <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.94;0.955;0.97;1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>
-  <text x="20" y="52" fill="#24292f">
-<tspan x="20" y="52.00" textLength="506" lengthAdjust="spacingAndGlyphs">                                                                    </tspan>
-<tspan x="20" y="65.25" textLength="506" lengthAdjust="spacingAndGlyphs">                          ▒▓▓▓▓██▓▓▓▓▓▓▒▒                           </tspan>
-<tspan x="20" y="78.50" textLength="506" lengthAdjust="spacingAndGlyphs">                      ▓▓▓███████████▓█▓▓▓▓▓▓                        </tspan>
-<tspan x="20" y="91.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▓▓█████████████▓▓▓██▓▓▓▓▓▓▓▒                     </tspan>
-<tspan x="20" y="105.00" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▓████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒                   </tspan>
-<tspan x="20" y="118.25" textLength="506" lengthAdjust="spacingAndGlyphs">                ▓████▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▒                  </tspan>
-<tspan x="20" y="131.50" textLength="506" lengthAdjust="spacingAndGlyphs">               ▓███▓▒▒▒▒▒▓▓▓▓▓▓▒▒░░░▒░░░░░░░▓▒▓▓▓▓▓                 </tspan>
-<tspan x="20" y="144.75" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓██▓▓▒▒▒▒░░░░░░░░░░░░░░░░░░░░ ░▓████▒                </tspan>
-<tspan x="20" y="158.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▓▓▓▓▓▒▒▒▒░░░░░░░░░░       ░░   ▒▓██▒                </tspan>
-<tspan x="20" y="171.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▓▓▓▓▒▒▒▒░░░░░░░░░         ░░░   ▒▓█▒                </tspan>
-<tspan x="20" y="184.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▒▓▒▒▒▒▒░░░░░░░░      ░░░░░░░░ ░▓▓█▒               </tspan>
-<tspan x="20" y="197.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▓▓▒▒▒▒░░░░░ ░░  ░░░░░░░ ░░░░░░ ░▓▓▒               </tspan>
-<tspan x="20" y="211.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▓▓▒▒▒▒░░░░░       ░░       ░░  ░  ▓▓▒               </tspan>
-<tspan x="20" y="224.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▒▓▓▓▓▓▓▓▒▒▒░░░░ ░░░░░░░▒▒▓▒▒░▒░    ▒▓▒               </tspan>
-<tspan x="20" y="237.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▒▒▓▓▓▓▓▓▓▓▓▓▒▒░░░░░▒▒▒▒▒░░   ░░   ░▓▒               </tspan>
-<tspan x="20" y="250.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▒▒▓▒▒▓▒░ ░▒▓▓▓▓▓▒░▒▓▓▒▓▒▓▒▒░░░░   ░▒                </tspan>
-<tspan x="20" y="264.00" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓▒▓▓▓░░░░░░░░░▓▓▓░  ░▓▓▓▓▓▓▓▓▓▓▓░  ░▓▒▒▒             </tspan>
-<tspan x="20" y="277.25" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▒█▓▒▒▓▓▓▓▓▓▓▓▓▓▓░▓▒     ▒░░░░░░░░░   ░▓░░▓▒            </tspan>
-<tspan x="20" y="290.50" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒░░▒▒▒▒░░░░  ▒▓░       ░░░░    ░  ░░░ ░▒▒           </tspan>
-<tspan x="20" y="303.75" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒░░░░░░    ▒▓▒░      ░        ░  ░░▓▒░░▒           </tspan>
-<tspan x="20" y="317.00" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒▒░░░░    ░░ ░░      ░▒░      ░░░░ ░▒░▒            </tspan>
-<tspan x="20" y="330.25" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓██▓▓▓▒░░░░    ▓▓▓█▓▓▓▓▓▓▓ ░▒░░░░ ░░░░░░░░░▒            </tspan>
-<tspan x="20" y="343.50" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▓█▓▓▒▓▒▒░░░░░▒▓▓▓▓▓▓▒▒▒▒   ░░░░░░░░░░░░ ▒▒             </tspan>
-<tspan x="20" y="356.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▒▓▓▓▓▓▒▒▒░░▓▓▓▒▒░░ ░░   ░░▒▒ ░░░░░░░░░▒               </tspan>
-<tspan x="20" y="370.00" textLength="506" lengthAdjust="spacingAndGlyphs">               ▒▒▓▓▓▒▒▒░ ▓██▓▓▓▓▓▒░░▓▓▓▓▓▓░░░░░░░░ ▒                </tspan>
-<tspan x="20" y="383.25" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▒▓▓▓▓▒░  ░▒▒▒▒░░░░ ░░   ░░░░░░░░░▒                 </tspan>
-<tspan x="20" y="396.50" textLength="506" lengthAdjust="spacingAndGlyphs">                  ▒▓▓▓▓▒░░░░▒▒▒▒░░░░░    ░░░░░░░▒▒                  </tspan>
-<tspan x="20" y="409.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▒▓▓▓▓▒▒▒░░░░░░░░░░   ░░░░░░▒▒▒                   </tspan>
-<tspan x="20" y="423.00" textLength="506" lengthAdjust="spacingAndGlyphs">                    ▒▓▓▓▒▒▒░░             ░░░▒▒▒▒                   </tspan>
-<tspan x="20" y="436.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▒▓▒░░░        ░░░▒▒▓▒░▒                   </tspan>
-<tspan x="20" y="449.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒███▓▓▓▓▓▓░░░░░░░░▒▒▓▓▓▓▒░▒                    </tspan>
-<tspan x="20" y="462.75" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓████████▓▓▓▓▓▓▓▓▓▓▓▓▓░░░▒                    </tspan>
-<tspan x="20" y="476.00" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓██████████████▓▓▓▓░░░░░▒                    </tspan>
-<tspan x="20" y="489.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓█████████▓▓▓░░░░░░░░▒                    </tspan>
-<tspan x="20" y="502.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓▓████▓▓▓▓▒░░░░░░░░░ ▒                    </tspan>
-<tspan x="20" y="515.75" textLength="506" lengthAdjust="spacingAndGlyphs">                    █▓▓▓▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░░ ▒                     </tspan>
-<tspan x="20" y="529.00" textLength="506" lengthAdjust="spacingAndGlyphs">                  ███▒▓▓▓▓▓▓▓▓▓▓▒░░░░░░░░░░░ ▒▒▓▒▒▓                 </tspan>
-<tspan x="20" y="542.25" textLength="506" lengthAdjust="spacingAndGlyphs">                  ████▒█▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░▒▓▓▒▒▒▒                 </tspan>
-<tspan x="20" y="555.50" textLength="506" lengthAdjust="spacingAndGlyphs">              █████▓▓██▒▒▓▓▓▓▓▓▓▒▒▒░░░░░░ ░▓▓▓▒▒▒▒▒▒▒▓▒             </tspan>
-<tspan x="20" y="568.75" textLength="506" lengthAdjust="spacingAndGlyphs">         ▓███▓▓▓▓██▓▒▓█▓▓▒▓▓▒▓▓▓▓▒▒▒▒░▓░░░▓█▓▒▒▒▒▒▒▒▒█▒▒▒▒▒▒        </tspan>
-<tspan x="20" y="582.00" textLength="506" lengthAdjust="spacingAndGlyphs">     ▓███▓▓▓▓▓▓▓▓▓▓█▓▒▓▓▓▒▓▓▓▒▓▓▓▓▒▒▒▒░░▒▓█▒▒▒▒▒▒▒▒▒▒█▒▒▒▒▒▒▒▓▒▒▓   </tspan>
-<tspan x="20" y="595.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓░░▒▓▒▓▒▒░▒▓▓▓▒▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▒▒▓▒▒▓█▓</tspan>
-<tspan x="20" y="608.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓███▓▒▓▒  ░░░▓▒█████▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▓▓▒▒▒▒▓█</tspan>
-<tspan x="20" y="621.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██████████▒ ▒██████████▒▒▒▒▒▒▒▒▒▓▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
-<tspan x="20" y="635.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓▓▓█████████████▒██▓██████████▓▒▒▒▒▒▓▒▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
-<tspan x="20" y="648.25" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓████████████████▓▓▓▓▓███████████▓▒▒▓▒▒▒▒▒▒▒█▓▒▓▒▒▓</tspan>
-<tspan x="20" y="661.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓████▓▓▓▓██▓▓▓████▓▓▓▓▓▓▓▓████████▓▓▓▓▓▒▒▒▒▒▒▓█▒▒▓▓▒▓</tspan>
-<tspan x="20" y="674.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓█▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓███▓█▓▓▓▓▒▒▒▒▒▒▓█▒▒▓█▒▒</tspan>
-<tspan x="20" y="688.00" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓█▒▒▒█▓▒</tspan>
-<tspan x="20" y="701.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓▓▒▒▒▓█▓</tspan>
-<tspan x="20" y="714.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▒▒▒▒▓▓▒▒▒▒██</tspan>
-<tspan x="20" y="727.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▓▒▒▒▓▓▒▒▒▒▓█</tspan>
-<tspan x="20" y="741.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▓▒▒▓▒▒▓▓▓▒▒▒▒▒▓</tspan>
-<tspan x="20" y="754.25" textLength="506" lengthAdjust="spacingAndGlyphs">█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▒▓▓▓▓▒▒▒▓▓▒▒▓▒▒▓</tspan>
-<tspan x="20" y="767.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▒▒▒▓▓▒▒▓▒▒▒</tspan>
-<tspan x="20" y="780.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▓▓▒▒▓▓▒▓▓▒▒▒</tspan>
+  <text x="30" y="52" fill="#24292f">
+<tspan x="30" y="52.00" textLength="506" lengthAdjust="spacingAndGlyphs">                                                                    </tspan>
+<tspan x="30" y="65.25" textLength="506" lengthAdjust="spacingAndGlyphs">                          ▒▓▓▓▓██▓▓▓▓▓▓▒▒                           </tspan>
+<tspan x="30" y="78.50" textLength="506" lengthAdjust="spacingAndGlyphs">                      ▓▓▓███████████▓█▓▓▓▓▓▓                        </tspan>
+<tspan x="30" y="91.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▓▓█████████████▓▓▓██▓▓▓▓▓▓▓▒                     </tspan>
+<tspan x="30" y="105.00" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▓████████████▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒                   </tspan>
+<tspan x="30" y="118.25" textLength="506" lengthAdjust="spacingAndGlyphs">                ▓████▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▒                  </tspan>
+<tspan x="30" y="131.50" textLength="506" lengthAdjust="spacingAndGlyphs">               ▓███▓▒▒▒▒▒▓▓▓▓▓▓▒▒░░░▒░░░░░░░▓▒▓▓▓▓▓                 </tspan>
+<tspan x="30" y="144.75" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓██▓▓▒▒▒▒░░░░░░░░░░░░░░░░░░░░ ░▓████▒                </tspan>
+<tspan x="30" y="158.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▓▓▓▓▓▒▒▒▒░░░░░░░░░░       ░░   ▒▓██▒                </tspan>
+<tspan x="30" y="171.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▓▓▓▓▒▒▒▒░░░░░░░░░         ░░░   ▒▓█▒                </tspan>
+<tspan x="30" y="184.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▒▓▒▒▒▒▒░░░░░░░░      ░░░░░░░░ ░▓▓█▒               </tspan>
+<tspan x="30" y="197.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓█▓▒▓▓▓▒▒▒▒░░░░░ ░░  ░░░░░░░ ░░░░░░ ░▓▓▒               </tspan>
+<tspan x="30" y="211.00" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▓▓▒▒▒▒░░░░░       ░░       ░░  ░  ▓▓▒               </tspan>
+<tspan x="30" y="224.25" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▒▓▓▓▓▓▓▓▒▒▒░░░░ ░░░░░░░▒▒▓▒▒░▒░    ▒▓▒               </tspan>
+<tspan x="30" y="237.50" textLength="506" lengthAdjust="spacingAndGlyphs">             ▓▓▓▒▒▓▓▓▓▓▓▓▓▓▓▒▒░░░░░▒▒▒▒▒░░   ░░   ░▓▒               </tspan>
+<tspan x="30" y="250.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▓▓▒▒▓▒▒▓▒░ ░▒▓▓▓▓▓▒░▒▓▓▒▓▒▓▒▒░░░░   ░▒                </tspan>
+<tspan x="30" y="264.00" textLength="506" lengthAdjust="spacingAndGlyphs">              ▓▓▒▓▓▓░░░░░░░░░▓▓▓░  ░▓▓▓▓▓▓▓▓▓▓▓░  ░▓▒▒▒             </tspan>
+<tspan x="30" y="277.25" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▒█▓▒▒▓▓▓▓▓▓▓▓▓▓▓░▓▒     ▒░░░░░░░░░   ░▓░░▓▒            </tspan>
+<tspan x="30" y="290.50" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒░░▒▒▒▒░░░░  ▒▓░       ░░░░    ░  ░░░ ░▒▒           </tspan>
+<tspan x="30" y="303.75" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒░░░░░░    ▒▓▒░      ░        ░  ░░▓▒░░▒           </tspan>
+<tspan x="30" y="317.00" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓▓█▓▒▒▒░░░░    ░░ ░░      ░▒░      ░░░░ ░▒░▒            </tspan>
+<tspan x="30" y="330.25" textLength="506" lengthAdjust="spacingAndGlyphs">           ▒▓██▓▓▓▒░░░░    ▓▓▓█▓▓▓▓▓▓▓ ░▒░░░░ ░░░░░░░░░▒            </tspan>
+<tspan x="30" y="343.50" textLength="506" lengthAdjust="spacingAndGlyphs">            ▒▓█▓▓▒▓▒▒░░░░░▒▓▓▓▓▓▓▒▒▒▒   ░░░░░░░░░░░░ ▒▒             </tspan>
+<tspan x="30" y="356.75" textLength="506" lengthAdjust="spacingAndGlyphs">             ▒▒▓▓▓▓▓▒▒▒░░▓▓▓▒▒░░ ░░   ░░▒▒ ░░░░░░░░░▒               </tspan>
+<tspan x="30" y="370.00" textLength="506" lengthAdjust="spacingAndGlyphs">               ▒▒▓▓▓▒▒▒░ ▓██▓▓▓▓▓▒░░▓▓▓▓▓▓░░░░░░░░ ▒                </tspan>
+<tspan x="30" y="383.25" textLength="506" lengthAdjust="spacingAndGlyphs">                 ▒▓▓▓▓▒░  ░▒▒▒▒░░░░ ░░   ░░░░░░░░░▒                 </tspan>
+<tspan x="30" y="396.50" textLength="506" lengthAdjust="spacingAndGlyphs">                  ▒▓▓▓▓▒░░░░▒▒▒▒░░░░░    ░░░░░░░▒▒                  </tspan>
+<tspan x="30" y="409.75" textLength="506" lengthAdjust="spacingAndGlyphs">                   ▒▓▓▓▓▒▒▒░░░░░░░░░░   ░░░░░░▒▒▒                   </tspan>
+<tspan x="30" y="423.00" textLength="506" lengthAdjust="spacingAndGlyphs">                    ▒▓▓▓▒▒▒░░             ░░░▒▒▒▒                   </tspan>
+<tspan x="30" y="436.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▒▓▒░░░        ░░░▒▒▓▒░▒                   </tspan>
+<tspan x="30" y="449.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒███▓▓▓▓▓▓░░░░░░░░▒▒▓▓▓▓▒░▒                    </tspan>
+<tspan x="30" y="462.75" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓████████▓▓▓▓▓▓▓▓▓▓▓▓▓░░░▒                    </tspan>
+<tspan x="30" y="476.00" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓██████████████▓▓▓▓░░░░░▒                    </tspan>
+<tspan x="30" y="489.25" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓█████████▓▓▓░░░░░░░░▒                    </tspan>
+<tspan x="30" y="502.50" textLength="506" lengthAdjust="spacingAndGlyphs">                     ▒▓▓▓▓▓▓████▓▓▓▓▒░░░░░░░░░ ▒                    </tspan>
+<tspan x="30" y="515.75" textLength="506" lengthAdjust="spacingAndGlyphs">                    █▓▓▓▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░░ ▒                     </tspan>
+<tspan x="30" y="529.00" textLength="506" lengthAdjust="spacingAndGlyphs">                  ███▒▓▓▓▓▓▓▓▓▓▓▒░░░░░░░░░░░ ▒▒▓▒▒▓                 </tspan>
+<tspan x="30" y="542.25" textLength="506" lengthAdjust="spacingAndGlyphs">                  ████▒█▓▓▓▓▓▓▓▓▓▒▒░░░░░░░░░▒▓▓▒▒▒▒                 </tspan>
+<tspan x="30" y="555.50" textLength="506" lengthAdjust="spacingAndGlyphs">              █████▓▓██▒▒▓▓▓▓▓▓▓▒▒▒░░░░░░ ░▓▓▓▒▒▒▒▒▒▒▓▒             </tspan>
+<tspan x="30" y="568.75" textLength="506" lengthAdjust="spacingAndGlyphs">         ▓███▓▓▓▓██▓▒▓█▓▓▒▓▓▒▓▓▓▓▒▒▒▒░▓░░░▓█▓▒▒▒▒▒▒▒▒█▒▒▒▒▒▒        </tspan>
+<tspan x="30" y="582.00" textLength="506" lengthAdjust="spacingAndGlyphs">     ▓███▓▓▓▓▓▓▓▓▓▓█▓▒▓▓▓▒▓▓▓▒▓▓▓▓▒▒▒▒░░▒▓█▒▒▒▒▒▒▒▒▒▒█▒▒▒▒▒▒▒▓▒▒▓   </tspan>
+<tspan x="30" y="595.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓░░▒▓▒▓▒▒░▒▓▓▓▒▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▒▒▓▒▒▓█▓</tspan>
+<tspan x="30" y="608.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓███▓▒▓▒  ░░░▓▒█████▒▒▒▒▒▒▒▒▒▒▓▓▒▒▒▒▒▓▓▒▒▒▒▓█</tspan>
+<tspan x="30" y="621.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██████████▒ ▒██████████▒▒▒▒▒▒▒▒▒▓▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
+<tspan x="30" y="635.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓▓▓█████████████▒██▓██████████▓▒▒▒▒▒▓▒▒▒▒▒▒▒▓▓▒▒▒▒▓</tspan>
+<tspan x="30" y="648.25" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓▓▓████████████████▓▓▓▓▓███████████▓▒▒▓▒▒▒▒▒▒▒█▓▒▓▒▒▓</tspan>
+<tspan x="30" y="661.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓████▓▓▓▓██▓▓▓████▓▓▓▓▓▓▓▓████████▓▓▓▓▓▒▒▒▒▒▒▓█▒▒▓▓▒▓</tspan>
+<tspan x="30" y="674.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓█▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓███▓█▓▓▓▓▒▒▒▒▒▒▓█▒▒▓█▒▒</tspan>
+<tspan x="30" y="688.00" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓█▒▒▒█▓▒</tspan>
+<tspan x="30" y="701.25" textLength="506" lengthAdjust="spacingAndGlyphs">▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓█▓▓█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▒▒▒▓▓▒▒▒▓█▓</tspan>
+<tspan x="30" y="714.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓██▓   ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▓▒▒▒▒▓▓▒▒▒▒██</tspan>
+<tspan x="30" y="727.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▒▒▓▒▒▒▓▓▒▒▒▒▓█</tspan>
+<tspan x="30" y="741.00" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▒▓▒▒▓▒▒▓▓▓▒▒▒▒▒▓</tspan>
+<tspan x="30" y="754.25" textLength="506" lengthAdjust="spacingAndGlyphs">█▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▒▓▓▓▓▒▒▒▓▓▒▒▓▒▒▓</tspan>
+<tspan x="30" y="767.50" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▒▒▒▓▓▒▒▓▒▒▒</tspan>
+<tspan x="30" y="780.75" textLength="506" lengthAdjust="spacingAndGlyphs">▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▒▓▓▓▓▓▓▒▓▓▓▓▓▓▓▒▒▓▓▒▓▓▒▒▒</tspan>
   </text>
 </g>
 
-<circle cx="948" cy="74" r="8" fill="none" stroke="#22c55e" stroke-width="2" opacity="0.6"/>
-<circle cx="948" cy="74" r="4" fill="#22c55e">
-  <animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/>
-</circle>
-
-<text x="560" y="50" fill="#24292f">
-<tspan x="560" y="50">github@pajarrrs</tspan> ————————————————————————————————————————————
-<tspan x="560" y="80" class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="value">    Running (stable)</tspan>
-<tspan x="560" y="110" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................................................ </tspan><tspan class="value">Pajar</tspan>
-<tspan x="560" y="140" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ......................... </tspan><tspan class="value" id="age_data">21 years, 10 months, 1 day</tspan>
-<tspan x="560" y="170" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .................................... </tspan><tspan class="value">Bogor, ID (UTC+7)</tspan>
-<tspan x="560" y="200" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Software Engineer Specialist</tspan>
-<tspan x="560" y="230" class="cc">. </tspan><tspan class="key">Environment</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Laravel, Node.js, React, Vue</tspan>
-<tspan x="560" y="260" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Git, Redis, Nginx, Sentry</tspan>
-<tspan x="560" y="290" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">PHP, JS/TS, SQL, REST API</tspan>
-<tspan x="560" y="320" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Indonesian (C1), English (B1)</tspan>
-<tspan x="560" y="350" class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="cc"> .................... </tspan><tspan class="value">Enterprise Web, ERP, E-Commerce</tspan>
-<tspan x="560" y="380" class="cc">. </tspan><tspan class="key">Education</tspan>:<tspan class="cc"> ...................... </tspan><tspan class="value">S1 Info Systems @ UNSIA</tspan>
-<tspan x="560" y="410" class="cc">. </tspan><tspan class="key">Interests</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Query Tuning, Clean Architecture</tspan>
-<tspan x="560" y="440">- Contact</tspan> ——————————————————————————————————————————————————
-<tspan x="560" y="470" class="cc">. </tspan><tspan class="key">Timezone</tspan>:<tspan class="cc"> .................................... </tspan><a href="https://time.is/WIB" target="_blank"><tspan class="value">WIB (UTC+7)</tspan></a>
-<tspan x="560" y="500" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ............................. </tspan><a href="mailto:pajarcoding@gmail.com" target="_blank"><tspan class="value">pajarcoding@gmail.com</tspan></a>
-<tspan x="560" y="530" class="cc">. </tspan><tspan class="key">Portfolio</tspan>:<tspan class="cc"> ............................. </tspan><a href="https://pajarr.vercel.app/" target="_blank"><tspan class="value">pajarr.vercel.app</tspan></a>
-<tspan x="560" y="560" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ............................. </tspan><a href="https://www.linkedin.com/in/pajar-09a1a023b/" target="_blank"><tspan class="value">in/pajar-09a1a023b</tspan></a>
-<tspan x="560" y="590">- GitHub Stats</tspan> —————————————————————————————————————————————
-<tspan x="560" y="620" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> ..... </tspan><tspan class="value" id="repo_data">21</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">23</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ........... </tspan><tspan class="value" id="star_data">0</tspan>
-<tspan x="560" y="650" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> .................. </tspan><tspan class="value" id="commit_data">204</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ........ </tspan><tspan class="value" id="follower_data">0</tspan>
-<tspan x="560" y="680" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> .. </tspan><tspan class="value" id="loc_data">1,015,386</tspan> ( <tspan class="addColor" id="loc_add">1,092,145</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">76,759</tspan><tspan class="delColor">--</tspan> )
-<tspan x="560" y="710" class="cc">    ————————————————————————————————————————————————————————</tspan>
-<tspan x="640" y="760" class="cc">// Turning slow workflows into reliable systems.</tspan>
+<text x="574" y="60" fill="#24292f" font-size="16.5px">
+<tspan x="574" y="60">github@pajarrrs</tspan><tspan class="cc"> ————————————————————————————————————————————</tspan>
+<tspan x="574" y="90" class="cc">. </tspan><tspan class="key">Status</tspan>:<tspan class="cc"> ............................... </tspan><tspan fill="#16a34a">●<animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite"/></tspan> <tspan class="value">Running (stable)</tspan>
+<tspan x="574" y="120" class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ................................................ </tspan><tspan class="value">Pajar</tspan>
+<tspan x="574" y="150" class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ....................... </tspan><tspan class="value" id="age_data">21 years, 10 months, 1 day</tspan>
+<tspan x="574" y="180" class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> .................................. </tspan><tspan class="value">Bogor, ID (UTC+7)</tspan>
+<tspan x="574" y="210" class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="value">Software Engineer Specialist</tspan>
+<tspan x="574" y="240" class="cc">. </tspan><tspan class="key">Environment</tspan>:<tspan class="cc"> ................ </tspan><tspan class="value">Laravel, Node.js, React, Vue</tspan>
+<tspan x="574" y="270" class="cc">. </tspan><tspan class="key">Tools</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">Git, Redis, Nginx, Sentry</tspan>
+<tspan x="574" y="300" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> ......... </tspan><tspan class="value">PHP, JS/TS, SQL, REST API</tspan>
+<tspan x="574" y="330" class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Indonesian (C1), English (B1)</tspan>
+<tspan x="574" y="360" class="cc">. </tspan><tspan class="key">Focus</tspan>:<tspan class="cc"> ................... </tspan><tspan class="value">Enterprise Web, ERP, E-Commerce</tspan>
+<tspan x="574" y="390" class="cc">. </tspan><tspan class="key">Education</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">S1 Info Systems @ UNSIA</tspan>
+<tspan x="574" y="420" class="cc">. </tspan><tspan class="key">Interests</tspan>:<tspan class="cc"> .............. </tspan><tspan class="value">Query Tuning, Clean Architecture</tspan>
+<tspan x="574" y="450">- Contact</tspan><tspan class="cc"> ——————————————————————————————————————————————————</tspan>
+<tspan x="574" y="480" class="cc">. </tspan><tspan class="key">Timezone</tspan>:<tspan class="cc"> .................................... </tspan><a href="https://time.is/WIB" target="_blank"><tspan class="value">WIB (UTC+7)</tspan></a>
+<tspan x="574" y="510" class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ............................. </tspan><a href="mailto:pajarcoding@gmail.com" target="_blank"><tspan class="value">pajarcoding@gmail.com</tspan></a>
+<tspan x="574" y="540" class="cc">. </tspan><tspan class="key">Portfolio</tspan>:<tspan class="cc"> ............................. </tspan><a href="https://pajarr.vercel.app/" target="_blank"><tspan class="value">pajarr.vercel.app</tspan></a>
+<tspan x="574" y="570" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ............................. </tspan><a href="https://www.linkedin.com/in/pajar-09a1a023b/" target="_blank"><tspan class="value">in/pajar-09a1a023b</tspan></a>
+<tspan x="574" y="600">- GitHub Stats</tspan><tspan class="cc"> —————————————————————————————————————————————</tspan>
+<tspan x="574" y="630" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> ....... </tspan><tspan class="value" id="repo_data">21</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">23</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ........... </tspan><tspan class="value" id="star_data">0</tspan>
+<tspan x="574" y="660" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ...................... </tspan><tspan class="value" id="commit_data">204</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ....... </tspan><tspan class="value" id="follower_data">0</tspan>
+<tspan x="574" y="690" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc" id="loc_data_dots"> ....... </tspan><tspan class="value" id="loc_data">1,015,386</tspan> ( <tspan class="addColor" id="loc_add">1,092,145</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">76,759</tspan><tspan class="delColor">--</tspan> )
+<tspan x="574" y="720" class="cc">————————————————————————————————————————————————————————————</tspan>
+<tspan x="574" y="768" class="cc">      // Turning slow workflows into reliable systems.</tspan>
 </text>
 </svg>
